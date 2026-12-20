@@ -8,11 +8,11 @@ ARG PYTHON37=https://www.python.org/ftp/python/3.7.17/Python-3.7.17.tar.xz
 ARG PYTHON38=https://www.python.org/ftp/python/3.8.20/Python-3.8.20.tar.xz
 ARG PYTHON39=https://www.python.org/ftp/python/3.9.25/Python-3.9.25.tar.xz
 ARG PYTHON310=https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tar.xz
-ARG PYTHON311=https://www.python.org/ftp/python/3.11.17/Python-3.11.18.tar.xz
-ARG PYTHON312=https://www.python.org/ftp/python/3.12.15/Python-3.12.16.tar.xz
-ARG PYTHON313=https://www.python.org/ftp/python/3.13.16/Python-3.13.18.tar.xz
-ARG PYTHON314=https://www.python.org/ftp/python/3.14.8/Python-3.14.11.tar.xz
-ARG PYTHON315=https://www.python.org/ftp/python/3.15.0/Python-3.15.3.tar.xz
+ARG PYTHON311=https://www.python.org/ftp/python/3.11.18/Python-3.11.18.tar.xz
+ARG PYTHON312=https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tar.xz
+ARG PYTHON313=https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tar.xz
+ARG PYTHON314=https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tar.xz
+ARG PYTHON315=https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tar.xz
 ARG PYTHON316=https://www.python.org/ftp/python/3.16.0/Python-3.16.0a3.tar.xz
 # Pypy https://www.pypy.org/download.html
 ARG PYPY27=https://downloads.python.org/pypy/pypy2.7-v8.1.1-linux64.tar.gz
@@ -23,7 +23,7 @@ ARG PYPY310=https://downloads.python.org/pypy/pypy3.10-v7.3.19-linux64.tar.bz2
 ARG PYPY311=https://downloads.python.org/pypy/pypy3.11-v8.0.1-linux64.tar.gz
 ARG PYPY312=https://downloads.python.org/pypy/pypy3.12-v8.1.1-linux64.tar.gz
 # Jython https://www.jython.org/download
-ARG JYTHON=https://repo1.maven.org/maven2/org/python/jython-installer/2.7.5/jython-installer-2.7.4.jar
+ARG JYTHON=https://github.com/jython/jython/releases/download/v2.7.5/jython-installer-2.7.5.jar
 # Micropython https://micropython.org/download
 ARG MICROPYTHON=https://micropython.org/resources/source/micropython-1.29.0.tar.xz
 
