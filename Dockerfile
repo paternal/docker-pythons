@@ -1,5 +1,5 @@
 FROM debian
-LABEL maintainer "Louis Paternault <spalax@gresille.org>"
+LABEL maintainer="Louis Paternault <spalax@gresille.org>"
 
 # Define download URLS
 # Python https://www.python.org/downloads/source/
@@ -385,4 +385,4 @@ RUN for bin in \
     $bin --version 2>&1; \
   done
 
-ENTRYPOINT /bin/bash
+ENTRYPOINT ["/bin/bash"]
